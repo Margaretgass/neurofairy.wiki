@@ -6,9 +6,11 @@ I am using the build process as personal, project based learning experience for 
 
 Feel free to follow along!
 
-Maggie 
+Maggie  
 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/81554362-4968-427d-b190-e2b607999beb" />
+<img width="512" height="768" alt="fairy-full" src="https://github.com/user-attachments/assets/7932b58c-83c3-4a53-9b77-b864fd7eda74" />
+
+
 
 
 
